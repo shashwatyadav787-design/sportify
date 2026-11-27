@@ -1,0 +1,529 @@
+
+/* GLOBAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #101410;
+    color: white;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+   /* HEADER */
+
+#header {
+    background-color: #101410;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.logo span,
+#footer span {
+    color: #c7f000;
+}
+
+
+/* NAVIGATION */
+
+#main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+#main-nav a {
+    color: white;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+#main-nav a:hover {
+    color: #c7f000;
+}
+
+
+/* SEARCH BOX */
+
+.search-box {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.search-box input {
+    width: 150px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+}
+
+.search-box button {
+    padding: 10px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #c7f000;
+    color: #101410;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #c7f000;
+    color: #101410;
+    border-radius: 5px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #c7f000;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+   /* HOME BANNER */
+
+#home {
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+
+    background:
+        linear-gradient(
+            to right,
+            #101410 5%,
+            rgba(16, 20, 16, 0.7) 55%,
+            rgba(16, 20, 16, 0.1) 100%
+        ),
+        url("./images/sports-banner.jpg") center/cover no-repeat;
+}
+
+.banner-content {
+    max-width: 600px;
+}
+
+.tagline {
+    color: #c7f000;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+#home h1 {
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+
+.banner-content p:not(.tagline) {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #dddddd;
+}
+
+
+   /* SPORTS SECTION */
+
+.section {
+    padding: 65px 0;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #aaaaaa;
+    margin-bottom: 30px;
+}
+
+
+/* SPORTS GRID */
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* SPORTS CARD */
+
+.sport-card {
+    background-color: #202820;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: 0.4s;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.sport-card img {
+    height: 210px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+.sport-card h3 {
+    padding: 15px 15px 5px;
+    font-size: 22px;
+}
+
+.sport-card p {
+    padding: 0 15px 20px;
+    color: #bbbbbb;
+    font-size: 14px;
+    flex-grow: 1;
+}
+
+.sport-card:hover {
+    transform: translateY(-8px);
+    background-color: #303a30;
+}
+
+.sport-card:hover img {
+    transform: scale(1.05);
+}
+
+
+/* REGISTER BUTTON */
+
+.register-btn {
+    display: block;
+    width: calc(100% - 30px);
+    margin: 0 15px 18px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 5px;
+
+    background-color: #c7f000;
+    color: #101410;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+
+/* SEARCH MESSAGE */
+
+#no-results {
+    display: none;
+    color: #c7f000;
+    margin-top: 25px;
+}
+
+
+   /* MARATHON SECTION */
+
+.marathon {
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+    padding: 50px 8%;
+
+    background:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.9),
+            rgba(0, 0, 0, 0.3)
+        ),
+        url("./images/marathon.jpg") center/cover no-repeat;
+}
+
+.marathon-content {
+    max-width: 600px;
+}
+
+.marathon h2 {
+    font-size: 40px;
+    margin: 15px 0;
+}
+
+.marathon-content p:not(.tagline) {
+    line-height: 1.8;
+    margin-bottom: 25px;
+    color: #dddddd;
+}
+
+
+   /* FOOTER */
+
+#footer {
+    background-color: #080b08;
+    text-align: center;
+    padding: 40px 0;
+}
+
+#footer h2 {
+    margin-bottom: 15px;
+}
+
+#footer p {
+    color: #bbbbbb;
+    margin: 10px 0;
+}
+
+#footer .copyright {
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+
+   /* REGISTRATION POPUP */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0, 0, 0, 0.85);
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+}
+
+.modal.active {
+    display: flex;
+}
+
+.modal-content,
+.success-content {
+    background-color: #202820;
+
+    width: 100%;
+    max-width: 430px;
+
+    padding: 30px;
+    border-radius: 12px;
+
+    position: relative;
+    text-align: center;
+
+    max-height: 90vh;
+    overflow-y: auto;
+
+    animation: popup 0.3s ease;
+}
+
+
+/* POPUP ANIMATION */
+
+@keyframes popup {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-content h2,
+.success-content h2 {
+    color: #c7f000;
+    margin-bottom: 10px;
+}
+
+.modal-subtitle {
+    color: #bbbbbb;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+
+/* CLOSE BUTTON */
+
+.close-btn {
+    position: absolute;
+    right: 15px;
+    top: 10px;
+
+    background: none;
+    border: none;
+
+    color: white;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+
+/* REGISTRATION FORM */
+
+#registration-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+#registration-form label {
+    margin: 12px 0 7px;
+    color: white;
+    font-size: 14px;
+}
+
+#registration-form input {
+    padding: 12px;
+
+    border-radius: 5px;
+    border: 1px solid #555;
+
+    background-color: #101410;
+    color: white;
+
+    outline: none;
+    width: 100%;
+}
+
+#registration-form input:focus {
+    border-color: #c7f000;
+}
+
+#registration-form input[readonly] {
+    color: #c7f000;
+}
+
+
+/* SUBMIT BUTTON */
+
+.submit-btn {
+    margin-top: 22px;
+    padding: 13px;
+
+    background-color: #c7f000;
+    color: #101410;
+
+    border: none;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: white;
+}
+
+
+   /* SUCCESS POPUP */
+
+.success-content {
+    padding: 40px 30px;
+}
+
+.success-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 20px;
+
+    border-radius: 50%;
+
+    background-color: #c7f000;
+    color: #101410;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 35px;
+}
+
+.success-content p {
+    color: #cccccc;
+    line-height: 1.7;
+    margin: 15px 0;
+}
+
+.success-content h3 {
+    color: #c7f000;
+    margin-top: 15px;
+}
+
+body.modal-open {
+    overflow: hidden;
+}
+
+
